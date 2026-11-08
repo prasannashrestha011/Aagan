@@ -1,2 +1,4 @@
 *.blend filter=lfs diff=lfs merge=lfs -text
 *.glb filter=lfs diff=lfs merge=lfs -text
+# Static checkouts must contain the browser model even without Git LFS.
+dist/newari-house/newari_heritage_house.glb -filter -diff -merge -text

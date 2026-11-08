@@ -20,7 +20,7 @@ Drag to orbit; scroll or pinch to zoom. Use the Front and Top buttons for preset
 
 ## Project assets
 
-`models/` contains the Blender projects, GLB exports, references, and renders. `dist/` contains the website and browser assets. Run `npm run build:newari-house` to sync the standalone walkthrough and its GLB from `models/newa-chen/` to the website.
+`models/` contains the Blender projects, GLB exports, references, and renders. `dist/` contains the website and browser assets. Run `git lfs pull` to fetch the source models. To sync the Newa Chén walkthrough and GLB to the website, run `npm ci --prefix models/newa-chen/viewer` and then `npm run build:newari-house`.
 
 | Model | Source | GLB export |
 | --- | --- | --- |
