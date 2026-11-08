@@ -1,0 +1,13 @@
+{
+  "name": "newa-chen-walkthrough",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node server.mjs",
+    "test": "node --test src/navigation.test.js"
+  },
+  "dependencies": {
+    "three": "0.180.0"
+  }
+}

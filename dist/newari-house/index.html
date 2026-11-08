@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Explore the brick and timber Newa Chén heritage house in Patan, Nepal.">
+  <title>Newa Chén | Heritage walkthrough</title>
+  <link rel="icon" href="./public/roof.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./src/style.css">
+  <script type="importmap">
+    {"imports":{"three":"../vendor/three.module.js","three/addons/":"../vendor/addons/","three/addons/controls/OrbitControls.js":"../vendor/OrbitControls.js"}}
+  </script>
+</head>
+<body>
+  <header>
+    <div class="identity">
+      <a href="../" aria-label="Back to Aangan"><img src="./public/roof.svg" alt="" width="34" height="34"></a>
+      <div><h1>Newa Chén</h1><p>Shrestha House · Patan, Nepal</p></div>
+    </div>
+    <div class="settings">
+      <label>Quality <select id="quality">
+        <option value="low">Low</option>
+        <option value="balanced" selected>Balanced</option>
+        <option value="high">High</option>
+      </select></label>
+      <label class="decorations"><input type="checkbox" id="decorations" checked> Bunting</label>
+    </div>
+  </header>
+  <main>
+    <canvas id="scene" aria-label="Interactive 3D reconstruction of Newa Chén" tabindex="0"></canvas>
+    <div id="loading" class="loading" role="status">
+      <p id="progress-text">Loading the house…</p>
+      <progress id="progress" max="100" aria-label="House loading progress"></progress>
+    </div>
+    <div class="footer">
+      <div class="directions">
+        <span id="mode-name">Orbit</span>
+        <p id="instructions">Drag to orbit · Scroll to zoom</p>
+      </div>
+      <nav aria-label="Camera controls">
+        <div class="modes" aria-label="Camera mode" role="group">
+          <button data-mode="orbit" aria-pressed="true">Orbit</button>
+          <button data-mode="walk" aria-pressed="false">Walk</button>
+          <button data-mode="fly" aria-pressed="false">Fly</button>
+        </div>
+        <button id="reset">Reset view</button>
+      </nav>
+      <div class="note">Photograph-led exterior · Conceptual interior<br><a href="./newari_heritage_house.glb" download>Download GLB</a></div>
+    </div>
+  </main>
+  <script type="module" src="./src/viewer.js"></script>
+</body>
+</html>
